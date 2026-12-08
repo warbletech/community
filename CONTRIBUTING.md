@@ -35,11 +35,16 @@ Before opening a PR:
 - Maintainers may request changes; please don't take it personally — we review the same way for our own commits.
 - We use **lazy consensus** — if no maintainer objects within the review window, your PR can be merged.
 
-## Signing commits
+## Signing commits vs. DCO sign-off
 
-Commits to all `warbletech` repos must be signed (GPG, SSH, or via GitHub's signed-by-web). Unsigned commits are blocked at merge time.
+- **Cryptographic commit signing (GPG / SSH / GitHub web):** Proves *who* authored a commit. Unsigned commits are blocked at merge time on protected branches.
+- **Developer Certificate of Origin (DCO):** Proves you have the *right* to submit the code under the project's license. Every commit in a PR must include a `Signed-off-by:` trailer matching the commit author (`git commit -s`).
 
-## DCO
+## Developer Certificate of Origin (DCO)
+
+By adding a `Signed-off-by: Name <email>` line to your commit messages (`git commit -s`), you certify the [Developer Certificate of Origin (DCO v1.1)](https://developercertificate.org/): you wrote the code yourself, or otherwise have the right to submit it under the repository's open-source license.
+
+## Apache-2.0 Contribution Grant
 
 By contributing, you agree your contributions are licensed under the [Apache License 2.0](LICENSE).
 
