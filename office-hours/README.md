@@ -4,6 +4,7 @@
 
 📅 **[Subscribe to the calendar (.ics)](https://warblecloud.com/community/office-hours/warble-office-hours.ics)**
 🎙️ **[Join Discord](https://discord.gg/kAfR57mVDX)**
+📺 **[YouTube (@warbletech)](https://www.youtube.com/@warbletech)**
 🐦 **[Schedule on warblecloud.com](https://warblecloud.com/community/office-hours)**
 
 ## Format
