@@ -12,7 +12,7 @@ A Working Group (WG) is a focused, persistent effort on one slice of Warble Clou
 | WG | Scope | Lead(s) | Meets |
 |---|---|---|---|
 | [agents](agents/) | Reflexion, Brain, agent runtimes | _open_ | TBD |
-| [k8s](k8s/) | Starling, ShrikeOps, FRAKMA | _open_ | TBD |
+| [k8s](k8s/) | Starling, Thornward (formerly ShrikeOps), FRAKMA | _open_ | TBD |
 | [finops](finops/) | FinOps Agent, cost reasoning | _open_ | TBD |
 | [devx](devx/) | DevCentral, docs, onboarding | _open_ | TBD |
 
