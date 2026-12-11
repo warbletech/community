@@ -8,24 +8,72 @@ Thanks for considering a contribution. This page covers how to land a PR, what w
 
 | What | Where |
 |---|---|
-| Code | Product repos under [github.com/warbletech](https://github.com/warbletech) — `warble-core`, `starling`, `reflexion`, etc. |
-| Docs | [`warble-core/frontend/src/app/devcentral`](https://github.com/warbletech/warble-core/tree/main/frontend/src/app/devcentral) and the relevant product repo |
+| Code | Public product repos under [github.com/warbletech](https://github.com/warbletech): [thornward](https://github.com/warbletech/thornward) (formerly ShrikeOps), [fenward](https://github.com/warbletech/fenward) (formerly Heron Ops), [thornward-demo](https://github.com/warbletech/thornward-demo), [starling](https://github.com/warbletech/starling), [starling-community](https://github.com/warbletech/starling-community), and [warble-army](https://github.com/warbletech/warble-army) |
+| Docs | This repository, [warbleoss.org](https://github.com/warbletech/warbleoss.org), and the docs in the relevant public product repo |
 | RFCs | [`rfcs/`](rfcs/) in this repo |
 | Showcase entries | [`showcase/`](showcase/) in this repo |
 | Working group artifacts | [`working-groups/<wg>`](working-groups/) in this repo |
 
 ## Good first issues
 
-Issues labeled [`good first issue`](https://github.com/search?q=org%3Awarbletech+label%3A%22good+first+issue%22+state%3Aopen&type=issues) across `warbletech` are the best entry points.
+Issues labeled `good first issue` are small, self-contained tasks written for first-time
+contributors. Filter this repository's issues by that label to find them. Issues also labeled
+`help wanted` are ones where maintainers especially welcome outside help.
+
+**Picking one up**
+
+1. Comment on the issue to claim it. A maintainer will assign it to you. If there is no update in
+   two weeks, we may offer it to someone else.
+2. Fork the repository and create a focused branch from the default branch.
+3. Make the change, and run the checks in the issue's "How to verify locally" section.
+4. Open a pull request that links the issue (`Fixes #<number>`). Use a
+   [Conventional Commits](https://www.conventionalcommits.org/) title (`docs:`, `fix:`, `feat:`).
+5. Sign off every commit (`git commit -s`, see the DCO section below).
+
+Stuck? Ask in the issue thread. Questions are welcome, and nobody will mind.
+
+**Writing one (maintainers)**
+
+A good first issue:
+
+- takes a newcomer a few hours at most, and is a single, focused pull request;
+- names the files to open first and, where possible, a similar change to copy from;
+- says what "done" looks like as a checklist;
+- gives the exact commands to verify the change locally;
+- needs no private infrastructure, credentials or unresolved design decisions.
+
+Use the **Good first issue** form (`.github/ISSUE_TEMPLATE/good_first_issue.yml`) so every
+issue has the same shape. Remove the label if a task turns out to need more context than a
+newcomer should have to find.
+
+## Proposing an enhancement
+
+Have an idea for a new capability or an improvement to an existing one?
+
+1. Search existing issues first.
+2. Open an issue with the **Enhancement** form. Start with the problem or use case, then the
+   behavior you propose and the alternatives you considered.
+3. Keep each issue to one capability. Large ideas are easier to land as a tracking issue plus
+   small follow-up issues.
+4. Wait for maintainer feedback on the design before writing a large pull request. Small
+   changes can go straight to a pull request.
+
+Maintainers triage enhancements against this repository's README and ROADMAP.md (where one
+exists), and decide whether and when to accept them. Opening an issue does not guarantee it will
+be accepted. Once the design is agreed, we may label it `help wanted`, or `good first issue` if it
+is newcomer-sized.
+
+Security problems are never filed as issues. Follow SECURITY.md to report them privately.
+
+All contributions are licensed under Apache-2.0 (see LICENSE).
 
 ## PR checklist
 
 Before opening a PR:
 
-- [ ] Tests pass locally (`npm test` for frontend, `pytest` for Python services)
-- [ ] Type-check is clean (`tsc --noEmit`)
-- [ ] No new lint warnings introduced
-- [ ] Commit messages follow [Conventional Commits](https://www.conventionalcommits.org/) — e.g. `feat(starling): ...`
+- [ ] The change belongs in this community repository (process, docs, RFCs, or showcase)
+- [ ] Commit messages follow [Conventional Commits](https://www.conventionalcommits.org/) — e.g. `docs: ...`
+- [ ] Every commit is signed off (`git commit -s`)
 - [ ] PR description explains *why*, not just *what*
 - [ ] Linked to an issue if one exists
 
