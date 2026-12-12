@@ -1,7 +1,7 @@
 # YouTube channel intro — first video
 
 **Length:** ~75 seconds (≈195 spoken words)
-**Format:** Talking head + over-the-shoulder of a real cluster + product slide intercuts
+**Format:** Talking head + over-the-shoulder of a terminal + product slide intercuts
 **Goal:** Tell a new viewer in 30 seconds what Warble is and why they should subscribe; tell them in the next 45 what to expect from the channel.
 
 ---

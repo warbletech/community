@@ -4,11 +4,11 @@
 
 ## Scope
 
-Starling MCP, ShrikeOps scanning, FRAKMA federation — Kubernetes lifecycle and safety.
+Starling MCP, Thornward scanning (formerly ShrikeOps), FRAKMA federation — Kubernetes lifecycle and safety.
 
 ## In scope
 - Starling MCP server + plugin protocol
-- ShrikeOps scanner rules (Pluto / Polaris / kube-score / CVE)
+- Thornward scanner rules (Pluto / Polaris / kube-score / CVE)
 - FRAKMA federated reasoning across clusters
 - Helm/manifest gating policies
 

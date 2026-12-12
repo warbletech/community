@@ -14,7 +14,7 @@ DevCentral docs, onboarding flows, code samples, getting-started experience.
 - Translation / localisation
 
 ## Out of scope
-- Marketing site copy (handled in `warble-core/frontend`)
+- Marketing site copy (not maintained in this repository)
 - Product-specific reference docs (see the relevant WG)
 
 ## Leads

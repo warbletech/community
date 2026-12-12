@@ -32,8 +32,7 @@ chromium --headless --disable-gpu \
 ## Upload settings on YouTube
 
 - **Banner**: YouTube Studio → Customisation → Branding → Banner image. Upload the PNG.
-- **Watermark**: use `wc_icon_512px.png` from the warble-core repo (`frontend/public/wc_icon_512px.png`).
-- **Profile picture**: use the bird mark from the same place.
+- **Watermark** and **profile picture**: use [`assets/warble-community-logo.png`](../assets/warble-community-logo.png) in this repository.
 - **About**: paste the description from [`channel-about.md`](channel-about.md) when that lands.
 
 ## Safe area
